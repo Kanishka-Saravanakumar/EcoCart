@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoCart — Shop Green. Live Clean. | Sustainable Shopping Store</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta name="description" content="EcoCart offers thoughtfully crafted, plastic-free everyday essentials for kitchen, personal care, home, and travel. Shop Green. Live Clean.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">EcoCart — Sustainable Living</p>
+          <h1 class="hero-title">Shop Green.<br>Live Clean.</h1>
+          <p class="hero-lead">
+            Everyday plastic-free essentials designed to feel calm in your home and gentle on the planet—from bamboo oral care and beeswax wraps to lasting steel and copper staples.
+          </p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn--primary btn--lg">Explore Shop</a>
+            <a href="categories.html" class="btn btn--outline btn--lg">Browse Categories</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg>
+              <span>100% Plastic-Free Shipping</span>
+            </div>
+            <div class="hero-meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+              <span>Natural, Tested Materials</span>
+            </div>
+            <div class="hero-meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+              <span>Frontend Demo • INR Prices</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="assets/images/hero-main.jpg" alt="Curated EcoCart sustainable home essentials including a bamboo tumbler, ceramic soap dispenser, steel bento lunchbox, beeswax wrap, and olive linen tote bag">
+          </div>
+          <div class="hero-float-note">
+            <div class="hero-float-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <div>
+              <div class="hero-float-title">Mindfully Curated Swaps</div>
+              <div class="hero-float-sub">Packed in unbleached kraft &amp; twine</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop by Category -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Explore Departments</span>
+            <h2 class="section-title">Shop by Category</h2>
+          </div>
+          <a href="categories.html" class="section-link">View all categories <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="category-grid" id="homeCategoryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section section--warm">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Picks</span>
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-subtitle">Realistic demonstration items priced in Indian Rupees (₹). Add items to test the live cart and checkout flow.</p>
+          </div>
+          <div class="filter-tabs" id="homeFilterTabs" role="tablist" aria-label="Filter featured products">
+            <button type="button" class="filter-tab is-active" data-filter="featured" role="tab" aria-selected="true">Featured</button>
+            <button type="button" class="filter-tab" data-filter="bestseller" role="tab" aria-selected="false">Best Sellers</button>
+            <button type="button" class="filter-tab" data-filter="new" role="tab" aria-selected="false">New Arrivals</button>
+            <button type="button" class="filter-tab" data-filter="kitchen" role="tab" aria-selected="false">Kitchen</button>
+            <button type="button" class="filter-tab" data-filter="personal-care" role="tab" aria-selected="false">Personal Care</button>
+          </div>
+        </div>
+        <div class="product-grid" id="homeFeaturedGrid"></div>
+        <div style="text-align:center;margin-top:2.75rem;">
+          <a href="shop.html" class="btn btn--outline btn--lg">View All Products</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose EcoCart -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Our Approach</span>
+          <h2 class="section-title">Why Choose EcoCart</h2>
+          <p class="section-subtitle">Simple, transparent choices designed to make sustainable living practical and effortless for everyday routines.</p>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg>
+            </div>
+            <h3 class="value-title">Plastic-Free Packaging</h3>
+            <p class="value-text">Every parcel is wrapped in recycled kraft paper, corrugated padding, and paper tape—never bubble wrap or polybags.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <h3 class="value-title">Honest Natural Materials</h3>
+            <p class="value-text">We prioritize bamboo, food-grade 304 steel, pure copper, organic cotton, jute, and palm-oil-free botanical blends.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="value-title">Small-Batch Artisans</h3>
+            <p class="value-text">Designed in partnership with independent makers, soap studios, potters, and weaving collectives across India.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 class="value-title">Built for Daily Reuse</h3>
+            <p class="value-text">Long-lasting goods engineered to be washed, refilled, and kept for years—cutting down single-use household waste.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotional Banner -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-content">
+            <span class="eyebrow">Limited Demo Bundle</span>
+            <h2>Start Your Zero-Waste Routine</h2>
+            <p>
+              Five plastic-free daily staples inside one reusable kraft box—hammered copper bottle, bamboo toothbrush, herbal cleansing bar, beeswax wraps, and cotton produce bag.
+            </p>
+            <div class="promo-price-row">
+              <span class="promo-price">₹1,699</span>
+              <span class="promo-compare">₹2,049</span>
+              <span class="badge badge--olive">Save ₹350</span>
+            </div>
+            <div style="display:flex;gap:0.8rem;flex-wrap:wrap;">
+              <a href="product.html?id=zero-waste-starter-kit" class="btn btn--olive">View Starter Kit</a>
+              <button type="button" class="btn btn--outline-light" data-add-cart="zero-waste-starter-kit">Add Kit to Cart</button>
+            </div>
+          </div>
+          <div class="promo-media">
+            <img src="assets/images/promo-banner.jpg" alt="Zero-Waste Starter Kit inside an open kraft gift box on dark forest stone">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials (Clearly Labelled Demo Content) -->
+    <section class="section section--warm">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Community Notes</span>
+            <h2 class="section-title">Customer Testimonials</h2>
+            <p class="section-subtitle">Sample reviews written for storefront design demonstration.</p>
+          </div>
+          <span class="badge badge--demo">Demo Content — Sample Reviews</span>
+        </div>
+        <div class="testimonials-grid" id="homeTestimonialsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="section">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <span class="eyebrow">Stay Informed</span>
+            <h2>Get calm living tips &amp; seasonal launches</h2>
+            <p>Occasional notes on low-waste swaps, plastic-free kitchen care, and new artisan releases. No spam, ever.</p>
+          </div>
+          <form class="newsletter-form" data-newsletter-form novalidate>
+            <label for="homeNewsletterEmail" class="sr-only">Email address</label>
+            <input type="email" id="homeNewsletterEmail" class="newsletter-input" placeholder="you@example.com" required>
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+            <p class="newsletter-note">Demo preview: submitting validates your email locally without sending data to a server.</p>
+            <p class="newsletter-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

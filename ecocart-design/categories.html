@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories — EcoCart | Sustainable Shopping Store</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta name="description" content="Explore EcoCart shopping categories: Kitchen, Personal Care, Home & Living, On The Go, Bath & Soap, and Zero-Waste Starter Kits.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="categories">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Categories</span>
+        </nav>
+        <h1>Shop by Category</h1>
+        <p>Organized by room and routine so finding practical plastic-free swaps feels simple and unhurried.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cat-showcase-grid" id="categoriesShowcaseGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const grid = document.getElementById('categoriesShowcaseGrid');
+      const { escapeHTML } = window.EcoCartUI;
+      const products = window.ECOCART_PRODUCTS || [];
+      const categories = window.ECOCART_CATEGORIES || [];
+
+      if (grid) {
+        grid.innerHTML = categories.map(cat => {
+          const items = products.filter(p => p.category === cat.id);
+          const minPrice = items.length ? Math.min(...items.map(p => p.price)) : 0;
+          return `
+            <a href="shop.html?category=${encodeURIComponent(cat.id)}" class="cat-showcase-card">
+              <div class="cat-showcase-img">
+                <img src="${escapeHTML(cat.image)}" alt="${escapeHTML(cat.name)}" loading="lazy">
+              </div>
+              <div class="cat-showcase-body">
+                <span class="eyebrow" style="margin-bottom:0.4rem;">${items.length} ${items.length === 1 ? 'product' : 'products'} · From ${window.EcoCartStore.formatINR(minPrice)}</span>
+                <h2>${escapeHTML(cat.name)}</h2>
+                <p>${escapeHTML(cat.description)}</p>
+                <span class="section-link" style="align-self:flex-start;">Explore ${escapeHTML(cat.name)} →</span>
+              </div>
+            </a>
+          `;
+        }).join('');
+      }
+    });
+  </script>
+</body>
+</html>

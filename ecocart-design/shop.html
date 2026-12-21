@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Products — EcoCart | Sustainable Shopping Store</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta name="description" content="Browse EcoCart's full collection of sustainable, plastic-free kitchen, personal care, home, and zero-waste gift essentials priced in INR.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="shop">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Shop</span>
+        </nav>
+        <h1>Shop Sustainable Essentials</h1>
+        <p>Filter by category, search by material or use, and explore realistic demonstration products in Indian Rupees (₹).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container shop-layout">
+        <aside class="shop-sidebar" aria-label="Product filters">
+          <div>
+            <h2 class="filter-block-title">Categories</h2>
+            <div class="filter-list" id="shopCategoryFilters"></div>
+          </div>
+
+          <div class="price-range-wrap">
+            <h2 class="filter-block-title">Max Price</h2>
+            <input type="range" id="shopPriceRange" min="300" max="2000" step="50" value="2000" aria-label="Maximum price filter">
+            <div class="price-range-labels">
+              <span>₹300</span>
+              <strong id="shopPriceVal">₹2,000</strong>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn--outline btn--sm btn--block" id="shopResetBtn">Reset Filters</button>
+
+          <div class="demo-notice" style="font-size:0.8rem;">
+            <div><strong>Tip:</strong> Demo coupon <strong>GREEN10</strong> saves 10% in the cart.</div>
+          </div>
+        </aside>
+
+        <div>
+          <div class="shop-toolbar">
+            <div class="shop-search-wrap">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" id="shopSearchInput" class="shop-search-input" placeholder="Search products..." aria-label="Search products">
+            </div>
+
+            <div class="shop-toolbar-right">
+              <span class="shop-count" id="shopCountLabel">Showing 12 products</span>
+              <label for="shopSortSelect" class="sr-only">Sort products</label>
+              <select id="shopSortSelect" class="sort-select">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Highest Rated</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="product-grid shop-product-grid" id="shopProductGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/shop.js"></script>
+</body>
+</html>
