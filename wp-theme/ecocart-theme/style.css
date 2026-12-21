@@ -1,0 +1,14 @@
+/*
+Theme Name: EcoCart Store Theme
+Theme URI: http://ecocart.test
+Author: EcoCart
+Description: Custom minimalist sustainable shopping theme powered by WordPress, WooCommerce, and MySQL ($wpdb). Brand palette: Olive (#B5BF7F), Forest (#245C3A), Leaf (#6B9B57), Off-white (#F7F8F2), Dark Green (#20352A).
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 8.0
+License: GPL v2 or later
+Text Domain: ecocart-theme
+*/
+
+/* Design system styles are enqueued from assets/css/style.css, pages.css, and woocommerce-overrides.css via functions.php. */

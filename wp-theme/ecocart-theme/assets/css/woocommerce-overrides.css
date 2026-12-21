@@ -1,0 +1,138 @@
+/* ==========================================================================
+   EcoCart — WooCommerce Visual Integration Styles
+   Styles real WooCommerce Cart, Checkout, My Account, Notices & Buttons
+   using the EcoCart brand palette.
+   ========================================================================== */
+
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.woocommerce #respond input#submit,
+.woocommerce a.button.alt,
+.woocommerce button.button.alt,
+.woocommerce input.button.alt,
+.wp-block-button__link,
+.wc-block-components-button {
+  background-color: var(--forest) !important;
+  color: var(--off-white) !important;
+  border-radius: var(--radius-pill) !important;
+  padding: 0.85rem 1.6rem !important;
+  font-family: var(--font-sans) !important;
+  font-weight: 600 !important;
+  border: none !important;
+  transition: background-color var(--transition) !important;
+}
+
+.woocommerce a.button:hover,
+.woocommerce button.button:hover,
+.woocommerce button.button.alt:hover,
+.wc-block-components-button:hover {
+  background-color: var(--forest-hover) !important;
+}
+
+.woocommerce form .form-row input.input-text,
+.woocommerce form .form-row textarea,
+.woocommerce form .form-row select {
+  padding: 0.78rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface);
+  font-family: var(--font-sans);
+  color: var(--dark);
+}
+
+.woocommerce-info,
+.woocommerce-message,
+.woocommerce-error {
+  border-top-color: var(--forest) !important;
+  background-color: var(--surface-warm) !important;
+  color: var(--dark) !important;
+  border-radius: var(--radius-sm);
+}
+
+.woocommerce-checkout #payment {
+  background-color: var(--surface) !important;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.woocommerce-checkout #payment div.payment_box {
+  background-color: var(--surface-warm) !important;
+  color: var(--text-muted) !important;
+}
+
+.woocommerce table.shop_table {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.woocommerce-MyAccount-navigation ul {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.8rem;
+}
+
+.woocommerce-MyAccount-navigation li a {
+  display: block;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.woocommerce-MyAccount-navigation li.is-active a {
+  background-color: var(--forest);
+  color: var(--off-white);
+}
+
+.ecocart-wc-price del {
+  color: var(--text-soft);
+  font-size: 0.86rem;
+  margin-right: 0.35rem;
+}
+
+.ecocart-wc-price ins {
+  text-decoration: none;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.woocommerce-result-count,
+.woocommerce-ordering {
+  margin: 0 !important;
+}
+
+.woocommerce-ordering select {
+  padding: 0.6rem 0.9rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+}
+
+/* WordPress wp_nav_menu integration inside .primary-nav */
+.primary-nav ul,
+ul.primary-nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.primary-nav li a {
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  padding-block: 0.35rem;
+  transition: color var(--transition);
+}
+
+.primary-nav li a:hover,
+.primary-nav li.current-menu-item > a {
+  color: var(--dark);
+  font-weight: 600;
+}
