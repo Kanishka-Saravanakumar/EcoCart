@@ -47,7 +47,9 @@ wp-config.php
 # uncomment the next line
 #/wp-content/themes
 # Local development and database backups
+# Ignore database dumps, but keep the project schema
 *.sql
+!sql/ecocart_tables.sql
 *.sql.zip
 *.bak
 *.backup
