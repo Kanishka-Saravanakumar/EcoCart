@@ -46,3 +46,17 @@ wp-config.php
 # Note: If you wish to whitelist themes,
 # uncomment the next line
 #/wp-content/themes
+# Local development and database backups
+*.sql
+*.sql.zip
+*.bak
+*.backup
+*.tmp
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local WordPress configuration
+wp-config.php
